@@ -2,6 +2,7 @@
 #include "pch.h"
 #include "MinHook.h"
 #include <iostream>
+#include <string>
 
 //BlackAnt's WLID Changer for GFWL
 //This was a pain but I got it to redirect to C:\wlid
@@ -177,11 +178,11 @@ HRESULT WINAPI WinVerifyTrustEx_new(
 
 DWORD WINAPI Initialize(LPVOID lpThreadParameter)
 {
-    AllocConsole();
-    FILE* f;
-    freopen_s(&f, "CONIN$", "r", stdin);
-    freopen_s(&f, "CONOUT$", "w", stdout);
-    freopen_s(&f, "CONOUT$", "w", stderr);
+    //AllocConsole();
+    //FILE* f;
+    //freopen_s(&f, "CONIN$", "r", stdin);
+    //freopen_s(&f, "CONOUT$", "w", stdout);
+    //freopen_s(&f, "CONOUT$", "w", stderr);
 
     char path[MAX_PATH];
     if (GetModuleFileNameA(NULL, path, MAX_PATH) != 0) {
